@@ -2,5 +2,6 @@
 .vscode
 
 # Ignore all object files.
-*.o
+bin
+build
 
